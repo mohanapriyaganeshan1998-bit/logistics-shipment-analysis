@@ -13,3 +13,8 @@ The analysis calculates on-time success rates, average delays, and balances outs
 - `shipment_full_analysis.xlsx`: the shipment data and summaries
 - `queries.sql`: SQL queries for monthly, route, and product analysis
 - `download.png` and `download (1).png`: monthly and product charts
+## Charts
+
+![Monthly charts](download.png)
+
+![Product charts](download%20(1).png)
