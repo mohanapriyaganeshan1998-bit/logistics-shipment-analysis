@@ -20,4 +20,17 @@ The analysis calculates on-time success rates, average delays, and balances outs
 
 ![Product charts](download%20(1).png)
 
+## Analysis Sections
+
+### 1. Product Breakdown
+This section shows, for each product, the number of shipments, the invoiced value, the amount received, and the balance still outstanding. It shows which goods bring in the most revenue and which carry the most unpaid value, so payment follow-up can be focused where it matters most.
+
+### 2. Gross Value by Route
+This section shows the total invoiced, received, and outstanding value for each export route, from origin country to destination country. It shows which destinations generate the most business and where payments are lagging.
+
+### 3. Monthly Gross Trend
+This section shows the invoiced and received value for each month. It shows whether shipping volume is growing or falling, and whether collections keep pace with billing from month to month.
+
+### 4. Delay Analysis by Product
+This section shows the average delay in days and the on-time rate for each product. It shows whether certain goods consistently arrive late, which helps identify where delivery planning needs attention.
 
