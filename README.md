@@ -33,3 +33,17 @@ This section shows the invoiced and received value for each month. It shows whet
 
 ### 4. Delay Analysis by Product
 This section shows the average delay in days and the on-time rate for each product. It shows whether certain goods consistently arrive late, which helps identify where delivery planning needs attention.
+
+## KPI Report
+
+| KPI | Value | What it means |
+|---|---|---|
+| Total shipments | 50 | Export shipments analysed, January to June 2026 |
+| On-time rate | 48% | Share of shipments that arrived within 2 days of plan |
+| Missed shipments | 26 | Shipments that arrived more than 2 days late |
+| Average delay | 2.78 days | Average days between planned and actual delivery |
+| Total invoiced | 714,000 USD | Total value billed to customers before payments |
+| Total received | 617,600 USD | Amount collected from customers so far |
+| Balance outstanding | 96,400 USD | Amount still owed by customers |
+| Success rate by month (lowest) | 30% in March | The weakest month for on-time delivery |
+| Largest unpaid product | Pharma | The product with the highest balance still owed |
