@@ -18,3 +18,9 @@ The analysis calculates on-time success rates, average delays, and balances outs
 ![Monthly charts](download.png)
 
 ![Product charts](download%20(1).png)
+
+## Charts
+
+![Monthly charts](download.png)
+
+![Product charts](download%20(1).png)
