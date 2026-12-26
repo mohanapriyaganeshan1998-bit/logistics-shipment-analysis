@@ -19,4 +19,4 @@ The analysis calculates on-time success rates, average delays, and balances outs
 
 ![Product charts](download%20(1).png)
 
-[![Monthly charts](download.png)](https://mohanapriyaganeshan1998-bit.github.io/logistics-shipment-analysis/dashboard.html)
+
