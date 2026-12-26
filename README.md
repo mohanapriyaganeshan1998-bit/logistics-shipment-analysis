@@ -15,8 +15,6 @@ The analysis calculates on-time success rates, average delays, and balances outs
 - `download.png` and `download (1).png`: monthly and product charts
 ## Charts
 
-![Monthly charts](download.png)
-
-![Product charts](download%20(1).png)
+[![Monthly charts](download.png)](https://mohanapriyaganeshan1998-bit.github.io/logistics-shipment-analysis/dashboard.html)
 
 
